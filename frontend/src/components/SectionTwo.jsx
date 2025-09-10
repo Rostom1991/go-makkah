@@ -2,7 +2,7 @@ import React from "react";
 
 function SectionTwo() {
   return (
-    <div className="w-[90%] mx-auto py-10 ">
+    <div className="sm:w-[90%] w-full mx-auto py-10 ">
       <div className="p-8">
         <h1 className="text-2xl text-rose-900">
           Comment ça se passe concrètement?
@@ -13,7 +13,7 @@ function SectionTwo() {
       </div>
 
       <div className="flex flex-col sm:flex-row justify-around shadow-lg  ">
-        <section className="grid sm:grid-cols-3 w-2/3 gap-y-8 place-items-center justify-center p-6 rounded  bg-yellow-100/75 ">
+        <section className="grid sm:grid-cols-3 sm:w-2/3 gap-y-8 place-items-center justify-center p-6 rounded  bg-yellow-100/75 ">
           <div className="bg-white hover:scale-3d hover:scale-95 transition-all ease-in-out duration-500 cursor-pointer border-2 border-gray-50 rounded h-48 w-48 flex flex-col items-center justify-around p-4">
             <div className="bg-yellow-600 h-8 w-8 flex items-center justify-center rounded-full ">
               <span className="text-white font-bold text-xl">1</span>

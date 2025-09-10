@@ -3,8 +3,8 @@ import React from "react";
 function SectionOne() {
   return (
     <div className="flex flex-col sm:flex-row gap-6 w-[90%] mx-auto   my-6">
-      <section className="  p-12 flex flex-col bg-white border-1 border-gray-200 gap-8 w-4/5">
-        <div className="flex flex-col bg-amber-50 hover:scale-[99%] ease-in-out transition mb-4 shadow-amber-100 shadow-xl p-6 border-2 border-gray-50 gap-6">
+      <section className="  p-12 flex flex-col bg-white border-1 border-gray-200 gap-8 w-full  sm:w-4/5">
+        <div className="flex flex-col  bg-amber-50 hover:scale-[99%] ease-in-out transition mb-4 shadow-amber-100 shadow-xl p-6 border-2 border-gray-50 gap-6">
           <h1 className="text-blue-900 font-medium text-lg">
             ⁠Le Contexte Du Hajj Aujourd’hui
           </h1>
@@ -77,7 +77,7 @@ function SectionOne() {
           </p>
         </div>
       </section>
-      <section className="sm:w-1/5 mx-auto  flex flex-col items-center justify-around  ">
+      <section className="sm:w-1/5 w-full mx-auto  flex flex-col items-center justify-around  ">
         <div className="bg-yellow-700/70 p-6  rounded text-white flex flex-col  items-center justify-center gap-4">
           <div className="flex  items-center justify-center gap-4 ">
             <svg

@@ -6,7 +6,7 @@ function Cards() {
       <h1 className="text-center p-8 text-yellow-700 font-medium text-2xl tracking-wider">
         Pourquoi Choisir GO Makkah?
       </h1>
-      <section className="grid grid-cols-2 sm:gap-0 gap-6 sm:grid-cols-5">
+      <section className="grid grid-cols-1 place-items-center sm:gap-0 gap-6 sm:grid-cols-5">
         <div className="h-48 hover:scale-101 hover:cursor-pointer transition-all ease-in-out duration-300 w-48 flex items-end  p-4 bg-blend-color bg-black/30  rounded bg-cover bg-no-repeat bg-[url('https://www.reviewofreligions.org/wp-content/uploads/2023/07/kaaba-june-1024x1024.jpg')] ">
           <span className="text-white text-[0.7rem] leading-4">
             Une expérience de plus de 10 ans dans l’organisation de voyages

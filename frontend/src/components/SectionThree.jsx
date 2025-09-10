@@ -2,7 +2,7 @@ import React from "react";
 
 function SectionThree() {
   return (
-    <div className="py-8 px-20 flex flex-col gap-6 w-2/3">
+    <div className="py-8 px-20 flex flex-col gap-6 sm:w-2/3">
       <h1 className="text-lg text-blue-800">
         Tout savoir sur nos formules Hajj Go-Makkah
       </h1>

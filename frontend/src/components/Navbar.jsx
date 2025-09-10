@@ -25,18 +25,18 @@ function Navbar() {
           </div>
         </nav>
       </div>
-      <nav className="bg-white/80 py-4 font-light  flex justify-between items-center px-12">
-        <div className="text-[0.6rem] flex gap-4 ">
+      <nav className="bg-white/80 shadow-xl   py-4 px-4 font-light  flex justify-between items-center sm:px-12">
+        <div className="sm:text-[0.6rem] text-[0.4rem] flex gap-4 ">
           <Link to="/">
-            <span className="cursor-pointer">Acceil</span>
+            <span className="cursor-pointer hover:underline">Acceil</span>
           </Link>
-          <span className="cursor-pointer">Omra</span>
-          <span className="cursor-pointer">Omra Combinée</span>
-          <span className="cursor-pointer">Hajj</span>
-          <span className="cursor-pointer">Voyages Monde</span>
-          <span className="cursor-pointer">Nos Services</span>
+          <span className="cursor-pointer hover:underline">Omra</span>
+          <span className="cursor-pointer hover:underline ">Omra Combinée</span>
+          <span className="cursor-pointer hover:underline ">Hajj</span>
+          <span className="cursor-pointer hover:underline">Voyages Monde</span>
+          <span className="cursor-pointer hover:underline">Nos Services</span>
         </div>
-        <div className="text-[0.6rem] flex items-center gap-6 ">
+        <div className="sm:text-[0.6rem] text-[0.4rem] flex items-center sm:gap-6 ">
           <div className="flex gap-1 items-center">
             <svg
               xmlns="http://www.w3.org/2000/svg"
