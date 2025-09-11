@@ -28,4 +28,10 @@ const addContact = async (req, res) => {
   }
 };
 
-module.exports = { addContact };
+const getContacts = async (req, res) => {
+  // const user_id = req.user._id;
+  const contacts = await contactModel.find({}).sort({ createdAt: -1 });
+  res.status(200).json(contacts);
+};
+
+module.exports = { addContact, getContacts };
