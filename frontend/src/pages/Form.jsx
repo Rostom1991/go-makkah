@@ -18,7 +18,7 @@ function Form() {
     e.preventDefault();
     const user = { name, lastName, phone, email, message };
     axios
-      .post("https://go-makkah1-backend.vercel.app/contact", user)
+      .post("https://backend-go-makkah.vercel.app/contact", user)
       .then((response) => {
         setSuccess(response.data.message);
         setTimeout(() => {
